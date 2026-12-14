@@ -1,0 +1,311 @@
+[
+  {
+    "kind": "book",
+    "title": "一个人的地球派对",
+    "release_year": 2026,
+    "creator": "徐雯",
+    "summary": "徐雯以多年辗转各地的生活为线索，记录轻装旅行中的日常选择与个人经历。",
+    "example_reviews": [
+      "【虚构演示短评】行旅题材条目演示文本，仅用于测试短评展示和点赞。"
+    ],
+    "source_url": "https://book.douban.com/subject/38649814/",
+    "source_rating": 8.8,
+    "tags": [
+      "旅行"
+    ]
+  },
+  {
+    "kind": "book",
+    "title": "G.W.F.黑格尔",
+    "release_year": 2026,
+    "creator": "[德] 汉斯·弗里德里希·富尔达",
+    "summary": "本书沿黑格尔的人生阶段梳理其生平、思想发展及其后续影响。",
+    "example_reviews": [
+      "【虚构演示短评】哲学类条目演示文本，仅用于测试短评展示和点赞。"
+    ],
+    "source_url": "https://book.douban.com/subject/38673122/",
+    "source_rating": 8.6,
+    "tags": [
+      "哲学"
+    ]
+  },
+  {
+    "kind": "book",
+    "title": "世界诞生之日",
+    "release_year": 2026,
+    "creator": "[美] 厄休拉·勒古恩",
+    "summary": "这部科幻故事集借助异星社会想象，探讨性别、亲密关系与个人自由。",
+    "example_reviews": [
+      "【虚构演示短评】科幻类条目演示文本，仅用于测试短评展示和点赞。"
+    ],
+    "source_url": "https://book.douban.com/subject/38552193/",
+    "source_rating": 9.2,
+    "tags": [
+      "科幻"
+    ]
+  },
+  {
+    "kind": "book",
+    "title": "凝神时刻",
+    "release_year": 2026,
+    "creator": "邓安庆",
+    "summary": "邓安庆以跨国文学行旅为线索，写下阅读、作家经历与故乡记忆交织的随笔。",
+    "example_reviews": [
+      "【虚构演示短评】随笔类条目演示文本，仅用于测试短评展示和点赞。"
+    ],
+    "source_url": "https://book.douban.com/subject/38593398/",
+    "source_rating": 8.7,
+    "tags": [
+      "旅行"
+    ]
+  },
+  {
+    "kind": "book",
+    "title": "留白",
+    "release_year": 2026,
+    "creator": "程乐松",
+    "summary": "本书从不确定性、自我与他人、技术和表达等议题出发，反思日常生活中的思考方式。",
+    "example_reviews": [
+      "【虚构演示短评】思想类条目演示文本，仅用于测试短评展示和点赞。"
+    ],
+    "source_url": "https://book.douban.com/subject/38612957/",
+    "source_rating": 7.6,
+    "tags": [
+      "哲学"
+    ]
+  },
+  {
+    "kind": "book",
+    "title": "三体",
+    "release_year": 2008,
+    "creator": "刘慈欣",
+    "summary": "一项面向宇宙的科学计划意外引来遥远文明的回应，人类由此面对来自星际的未知威胁。",
+    "example_reviews": [
+      "【虚构演示短评】从科学设定逐步推向文明尺度的危机，适合作为科幻作品详情与评分演示。"
+    ],
+    "source_url": "https://book.douban.com/subject/2567698/",
+    "source_rating": 8.9,
+    "tags": [
+      "科幻"
+    ]
+  },
+  {
+    "kind": "book",
+    "title": "看不见的中东",
+    "release_year": 2024,
+    "creator": "姚璐",
+    "summary": "作者以旅行观察为线索，带读者走近中东地区多层次的历史、社会与日常生活。",
+    "example_reviews": [
+      "【虚构演示短评】旅行视角让陌生地域更容易进入，适合作为纪实类作品的浏览示例。"
+    ],
+    "source_url": "https://book.douban.com/subject/37076175/",
+    "source_rating": 8.5,
+    "tags": [
+      "旅行",
+      "历史",
+      "文学"
+    ]
+  },
+  {
+    "kind": "book",
+    "title": "个体生活",
+    "release_year": 2026,
+    "creator": "[德] 吕迪格尔·萨弗兰斯基",
+    "summary": "本书围绕思想家与作家的生命经历，讨论个体如何在时代和社会环境中形成自我。",
+    "example_reviews": [
+      "【虚构演示短评】把思想与个人处境放在一起阅读，能看到观念如何回应现实生活。"
+    ],
+    "source_url": "https://book.douban.com/subject/38596791/",
+    "source_rating": 8.5,
+    "tags": [
+      "哲学"
+    ]
+  },
+  {
+    "kind": "book",
+    "title": "瞳中剑",
+    "release_year": 2026,
+    "creator": "夏桑",
+    "summary": "一段交错古今的奇幻故事，将人工智能、异能冒险与唐代谜案编织在一起。",
+    "example_reviews": [
+      "【虚构演示短评】古今线索和科幻设定并置，适合作为类型作品的条目演示。"
+    ],
+    "source_url": "https://book.douban.com/subject/38627395/",
+    "source_rating": 8.4,
+    "tags": [
+      "科幻"
+    ]
+  },
+  {
+    "kind": "book",
+    "title": "活水",
+    "release_year": 2026,
+    "creator": "[英] 罗伯特·麦克法伦",
+    "summary": "作者沿着不同地域的水脉展开行旅，从河流与水域观察自然、地方记忆和人的生活。",
+    "example_reviews": [
+      "【虚构演示短评】将行走见闻与水的主题结合，阅读时像跟随作者进行一趟自然旅行。"
+    ],
+    "source_url": "https://book.douban.com/subject/38495054/",
+    "source_rating": 9.0,
+    "tags": [
+      "旅行"
+    ]
+  },
+  {
+    "kind": "book",
+    "title": "哲学家的最后一课",
+    "release_year": 2025,
+    "creator": "朱锐",
+    "summary": "作者在生命最后阶段记录对疾病、死亡与活着的思考，留下直面有限生命的文字。",
+    "example_reviews": [
+      "【虚构演示短评】文字平静地谈论生命终点，也让人重新留意当下如何生活。"
+    ],
+    "source_url": "https://book.douban.com/subject/37269363/",
+    "source_rating": 8.6,
+    "tags": [
+      "哲学"
+    ]
+  },
+  {
+    "kind": "book",
+    "title": "挽救计划",
+    "release_year": 2021,
+    "creator": "[美] 安迪·威尔",
+    "summary": "一名身处太空的工程师必须依靠科学推理和临场创造力，寻找拯救地球的办法。",
+    "example_reviews": [
+      "【虚构演示短评】科学问题与幽默叙事交替推进，太空求生过程读起来轻快又紧张。"
+    ],
+    "source_url": "https://book.douban.com/subject/35494160/",
+    "source_rating": 9.1,
+    "tags": [
+      "科幻"
+    ]
+  },
+  {
+    "kind": "book",
+    "title": "陌生的阿富汗",
+    "release_year": 2024,
+    "creator": "班卓",
+    "summary": "作者独自背包走访阿富汗多地，在旅途中观察文化差异，并记录陌生人之间的相遇。",
+    "example_reviews": [
+      "【虚构演示短评】个人行程串起对当地生活的观察，呈现了旅行中具体而真实的相遇。"
+    ],
+    "source_url": "https://book.douban.com/subject/36996591/",
+    "source_rating": 8.7,
+    "tags": [
+      "女性",
+      "旅行",
+      "写作",
+      "城市",
+      "文学"
+    ]
+  },
+  {
+    "kind": "book",
+    "title": "福柯：广播电台访谈1961-1983 I",
+    "release_year": 2026,
+    "creator": "[法] 米歇尔·福柯",
+    "summary": "本册收录福柯早期参与的广播访谈文字，呈现他在公共对话中讨论文化与思想的方式。",
+    "example_reviews": [
+      "【虚构演示短评】访谈形式让思想讨论更有现场感，也能看到福柯早期表达的面貌。"
+    ],
+    "source_url": "https://book.douban.com/subject/38915050/",
+    "source_rating": 8.4,
+    "tags": [
+      "哲学"
+    ]
+  },
+  {
+    "kind": "book",
+    "title": "三体Ⅱ",
+    "release_year": 2008,
+    "creator": "刘慈欣",
+    "summary": "面对三体文明逼近，地球启动由四位面壁者主导的秘密计划，尝试扭转人类的生存危局。",
+    "example_reviews": [
+      "【虚构演示短评】面壁计划提供了独特的策略悬念，把星际危机与人类决策紧密连在一起。"
+    ],
+    "source_url": "https://book.douban.com/subject/3066477/",
+    "source_rating": 9.3,
+    "tags": [
+      "科幻"
+    ]
+  },
+  {
+    "kind": "book",
+    "title": "血与蜜之地",
+    "release_year": 2024,
+    "creator": "刘子超",
+    "summary": "作者以行旅和现场观察书写巴尔干地区的历史记忆、社会变迁与普通人的生活。",
+    "example_reviews": [
+      "【虚构演示短评】历史背景与旅途见闻交织，让地域叙事不止于风景，也关注人的经历。"
+    ],
+    "source_url": "https://book.douban.com/subject/37022123/",
+    "source_rating": 8.5,
+    "tags": [
+      "旅行",
+      "文学",
+      "历史",
+      "中国文学"
+    ]
+  },
+  {
+    "kind": "book",
+    "title": "哲学如何让人获得快乐",
+    "release_year": 2026,
+    "creator": "[法] 弗雷德里克·勒努瓦",
+    "summary": "作者结合斯宾诺莎的思想与生平，讨论理解情感、认识自我和追求快乐的可能路径。",
+    "example_reviews": [
+      "【虚构演示短评】把哲学观念联系到日常情绪与选择，读后能引出对幸福的进一步思考。"
+    ],
+    "source_url": "https://book.douban.com/subject/38465261/",
+    "source_rating": 7.8,
+    "tags": [
+      "哲学"
+    ]
+  },
+  {
+    "kind": "book",
+    "title": "三体Ⅲ",
+    "release_year": 2010,
+    "creator": "刘慈欣",
+    "summary": "人类与三体文明的冲突扩展到更辽阔的宇宙尺度，故事继续追问文明在宇宙中的处境。",
+    "example_reviews": [
+      "【虚构演示短评】想象尺度进一步扩大，系列前作埋下的问题在这里走向更宏大的展开。"
+    ],
+    "source_url": "https://book.douban.com/subject/5363767/",
+    "source_rating": 9.2,
+    "tags": [
+      "科幻"
+    ]
+  },
+  {
+    "kind": "book",
+    "title": "盖特伍德奶奶去徒步",
+    "release_year": 2026,
+    "creator": "[美] 本·蒙哥马利",
+    "summary": "本书记录盖特伍德在67岁时独自完成阿巴拉契亚步道徒步的经历，以及这段旅程的影响。",
+    "example_reviews": [
+      "【虚构演示短评】一段晚年重新出发的徒步经历，给人的鼓舞来自行动本身而非空泛口号。"
+    ],
+    "source_url": "https://book.douban.com/subject/37761156/",
+    "source_rating": 8.0,
+    "tags": [
+      "旅行"
+    ]
+  },
+  {
+    "kind": "book",
+    "title": "深渊大饭店",
+    "release_year": 2026,
+    "creator": "[英] 斯图尔特·杰弗里斯",
+    "summary": "这部群体传记描写法兰克福学派思想家之间的交往、论争与成长经历，勾勒其思想脉络。",
+    "example_reviews": [
+      "【虚构演示短评】通过人物关系串联学术思想，读者可以从争论和合作中理解学派的发展。"
+    ],
+    "source_url": "https://book.douban.com/subject/38552885/",
+    "source_rating": 9.1,
+    "tags": [
+      "哲学"
+    ]
+  }
+]

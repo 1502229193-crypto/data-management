@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ work.title }} · 新豆瓣</title>
+  <style>
+    body{font:16px/1.6 system-ui,sans-serif;max-width:800px;margin:2rem auto;padding:0 1rem;color:#222}
+    input,textarea,select,button{font:inherit;padding:.45rem;margin:.25rem} textarea{display:block;width:min(100%,36rem);height:5rem}
+    li{margin:1rem 0}.muted{color:#666} a{color:#176b55}
+  </style>
+</head>
+<body>
+  <p><a href="/">← 返回作品列表</a></p>
+  <h1>{{ work.title }}</h1>
+  <p>{{ "电影" if work.kind == "movie" else "图书" }}
+    {% if work.release_year %} · {{ work.release_year }}{% endif %}
+    {% if work.creator %} · {{ "导演" if work.kind == "movie" else "作者" }}：{{ work.creator }}{% endif %}
+  </p>
+  <p>标签：{{ work.tags|map(attribute="name")|join(" / ") or "暂无" }}</p>
+  <p>本站均分：{{ average_rating }} / 5（{{ rating_count }} 人评分）
+    {% if work.source_rating is not none %} · 来源站评分：{{ work.source_rating }} / 10{% endif %}
+  </p>
+  <p>{{ work.summary or "暂无简介。请补充经核实并由自己撰写的简介。" }}</p>
+  {% if work.source_url %}<p><a href="{{ work.source_url }}" rel="noreferrer">来源页面</a></p>{% endif %}
+  {% if logged_in %}
+  <section>
+    <h2>记录这部作品</h2>
+    <form id="rating-form">
+      <label>评分
+        <select name="stars">
+          {% for star in range(1, 6) %}<option value="{{ star }}">{{ star }} 星</option>{% endfor %}
+        </select>
+      </label>
+      <button>保存/修改评分</button>
+      <button type="button" id="delete-rating">删除我的评分</button>
+    </form>
+    <form id="status-form">
+      <label>状态
+        <select name="status">
+          <option value="want">想看/想读</option>
+          <option value="doing">在看/在读</option>
+          <option value="done">看过/读过</option>
+        </select>
+      </label>
+      <button>保存状态</button>
+    </form>
+    <form id="review-form">
+      <label>短评 <textarea name="body" maxlength="1000" required placeholder="写下你的短评"></textarea></label>
+      <button>发表/修改短评</button>
+    </form>
+  </section>
+  {% else %}
+  <p class="muted">登录后即可评分、标记状态、发表短评和点赞。</p>
+  {% endif %}
+  <h2>短评</h2>
+  <ul>
+    {% for review in reviews %}
+    <li>
+      <strong>{{ review.nickname }}</strong> · {{ review.body }}
+      <div class="muted">有用 {{ review.like_count }} 次
+        {% if logged_in %}
+        <button class="like" data-id="{{ review.review_id }}">点赞</button>
+        <button class="unlike" data-id="{{ review.review_id }}">取消点赞</button>
+        {% endif %}
+      </div>
+    </li>
+    {% else %}
+    <li class="muted">还没有短评。</li>
+    {% endfor %}
+  </ul>
+  <script>
+    async function send(path, method, payload) {
+      const response = await fetch(path, {
+        method,
+        headers: {"Content-Type": "application/json"},
+        body: payload ? JSON.stringify(payload) : undefined
+      });
+      const result = await response.json();
+      alert(result.error || result.message || "操作完成");
+      if (response.ok) location.reload();
+    }
+    const workId = {{ work.work_id }};
+    const ratingForm = document.querySelector("#rating-form");
+    if (ratingForm) {
+      ratingForm.addEventListener("submit", event => {
+        event.preventDefault();
+        send(`/api/works/${workId}/rating`, "PUT", Object.fromEntries(new FormData(ratingForm)));
+      });
+      document.querySelector("#delete-rating").addEventListener("click", () =>
+        send(`/api/works/${workId}/rating`, "DELETE")
+      );
+      document.querySelector("#status-form").addEventListener("submit", event => {
+        event.preventDefault();
+        send(`/api/works/${workId}/status`, "PUT", Object.fromEntries(new FormData(event.currentTarget)));
+      });
+      document.querySelector("#review-form").addEventListener("submit", event => {
+        event.preventDefault();
+        send(`/api/works/${workId}/reviews`, "PUT", Object.fromEntries(new FormData(event.currentTarget)));
+      });
+      document.querySelectorAll(".like").forEach(button => button.addEventListener("click", () =>
+        send(`/api/reviews/${button.dataset.id}/like`, "PUT")
+      ));
+      document.querySelectorAll(".unlike").forEach(button => button.addEventListener("click", () =>
+        send(`/api/reviews/${button.dataset.id}/like`, "DELETE")
+      ));
+    }
+  </script>
+</body>
+</html>

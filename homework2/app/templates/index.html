@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>新豆瓣 · 作品</title>
+  <style>
+    body{font:16px/1.6 system-ui,sans-serif;max-width:900px;margin:2rem auto;padding:0 1rem;color:#222}
+    input,button{font:inherit;padding:.45rem;margin:.2rem} a{color:#176b55} li{margin:.6rem 0}
+    .muted{color:#666}.forms{display:flex;flex-wrap:wrap;gap:1rem}.forms form{border:1px solid #ddd;padding:.7rem}
+  </style>
+</head>
+<body>
+  <h1>新豆瓣</h1>
+  <p>影视与图书评分、短评和片单演示</p>
+  <div class="forms">
+    <form method="get" action="/">
+      <label>作品名称 <input name="q" value="{{ query }}" placeholder="输入关键词"></label>
+      <label>标签
+        <select name="tag">
+          <option value="">全部</option>
+          {% for tag in tags %}
+          <option value="{{ tag.name }}" {% if tag_name == tag.name %}selected{% endif %}>{{ tag.name }}</option>
+          {% endfor %}
+        </select>
+      </label>
+      <button type="submit">搜索</button>
+    </form>
+    <form id="login-form">
+      <strong>登录</strong>
+      <input name="username" required placeholder="用户名">
+      <input name="password" type="password" required placeholder="密码">
+      <button>登录</button>
+    </form>
+    <form id="register-form">
+      <strong>注册</strong>
+      <input name="username" required placeholder="用户名">
+      <input name="nickname" required placeholder="昵称">
+      <input name="password" type="password" minlength="8" required placeholder="至少 8 位密码">
+      <button>注册</button>
+    </form>
+  </div>
+  <p><a href="/api/rankings">查看高分榜 API</a> · <button id="logout">退出登录</button></p>
+  <ul>
+    {% for work in works %}
+    <li>
+      <a href="/works/{{ work.work_id }}">{{ work.title }}</a>
+      {% if work.release_year %}<span class="muted">({{ work.release_year }})</span>{% endif %}
+      · {{ "电影" if work.kind == "movie" else "图书" }}
+      · {{ work.tags|map(attribute="name")|join(" / ") }}
+    </li>
+    {% else %}
+    <li class="muted">没有匹配的作品。请先采集并导入示例数据。</li>
+    {% endfor %}
+  </ul>
+  <script>
+    async function sendForm(form, path) {
+      form.addEventListener("submit", async event => {
+        event.preventDefault();
+        const payload = Object.fromEntries(new FormData(form));
+        const response = await fetch(path, {
+          method: "POST",
+          headers: {"Content-Type": "application/json"},
+          body: JSON.stringify(payload)
+        });
+        const result = await response.json();
+        alert(result.error || "操作成功");
+        if (response.ok) location.reload();
+      });
+    }
+    sendForm(document.querySelector("#login-form"), "/api/auth/login");
+    sendForm(document.querySelector("#register-form"), "/api/auth/register");
+    document.querySelector("#logout").addEventListener("click", async () => {
+      const response = await fetch("/api/auth/logout", {method: "POST"});
+      const result = await response.json();
+      alert(result.message);
+      location.reload();
+    });
+  </script>
+</body>
+</html>
